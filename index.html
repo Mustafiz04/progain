@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progain · Corporate Gifting & Procurement</title>
+<meta name="description" content="Progain is your end-to-end corporate gifting partner: curated, customised and branded gift kits for onboarding, appreciation, festivals, events and clients, plus made-to-order procurement through our cloud factory.">
+<link rel="icon" type="image/png" href="images/progain-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Contact details and gift kits live in script.js (CONFIG + KITS at the top) -->
+
+<header class="header" id="top">
+  <div class="wrap header-in">
+    <a href="#top" class="logo"><img src="images/progain-logo.png" alt="Progain" width="117" height="37"></a>
+    <nav class="nav" id="nav">
+      <a href="#kits">Gift kits</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#merch">Merchandise</a>
+      <a href="#procurement">Procurement</a>
+      <a href="#clients">Clients</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#contact" class="btn btn-dark btn-sm header-cta">Enquire</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">Corporate gifting collection</p>
+      <h1>Thoughtful gifts. <span>Lasting impressions.</span></h1>
+      <p class="lead">A complete bespoke gifting solution for corporates: curated, customised and branded kits for your employees, clients and events, delivered on time.</p>
+      <div class="actions">
+        <a href="#kits" class="btn btn-dark">Explore gift kits</a>
+        <a href="#contact" class="btn btn-line">Talk to us</a>
+      </div>
+      <dl class="stats">
+        <div><dt>100+</dt><dd>manufacturing units in our network</dd></div>
+        <div><dt>10</dt><dd>gifting occasions covered</dd></div>
+        <div><dt>3 cities</dt><dd>Delhi, Mumbai, Bangalore</dd></div>
+      </dl>
+    </div>
+    <figure class="hero-img">
+      <img src="images/hero-flatlay.jpg" alt="A branded Progain gift set with bottle, mug, notebook, chocolates and earbuds" width="950" height="780" fetchpriority="high">
+      <figcaption>Every kit includes a customised message notecard.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- CLIENT LOGOS -->
+<section class="clients" id="clients" aria-label="Our clients">
+  <div class="wrap clients-head"><p>Trusted by teams at</p></div>
+  <div class="logo-marquee">
+    <div class="logo-track" id="logoTrack"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap about">
+    <img class="about-img" src="images/about-premium-box.jpg" alt="Premium branded gift box with a copper bottle, headphones and coffee" loading="lazy" width="1400" height="933">
+    <div>
+      <p class="kicker">About us</p>
+      <h2>Your end-to-end gifting partner</h2>
+      <p class="lead">Thoughtfully curated and customised gifting solutions for every business occasion.</p>
+      <p class="body">Employee and client gifting, corporate events, festive celebrations, dealer meets and brand promotions. We bring quality, creativity, customisation and timely delivery, from concept to completion.</p>
+      <p class="pull">You share the occasion. We take care of the gifting.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY PROGAIN -->
+<section class="section section-alt" id="why">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Why Progain</p><h2>Designed around your business</h2></div>
+    <dl class="why">
+      <div><dt>End-to-end solutions</dt><dd>From idea to final delivery.</dd></div>
+      <div><dt>Curated product range</dt><dd>Across categories and budgets.</dd></div>
+      <div><dt>Customisation & branding</dt><dd>Gifts that reflect your brand identity.</dd></div>
+      <div><dt>Trusted quality</dt><dd>In the product, the finish and the presentation.</dd></div>
+      <div><dt>Competitive pricing</dt><dd>Value without compromising on quality.</dd></div>
+      <div><dt>On-time delivery</dt><dd>Reliable execution and timelines.</dd></div>
+      <div><dt>Every occasion</dt><dd>From employee gifts to brand promotions.</dd></div>
+      <div><dt>Dedicated support</dt><dd>Personalised assistance from start to finish.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- OCCASIONS -->
+<section class="section" id="occasions">
+  <div class="wrap">
+    <div class="head head-row">
+      <div><p class="kicker">Gifting occasions</p><h2>Make every occasion memorable</h2></div>
+      <div class="arrows">
+        <button class="arrow" id="occPrev" aria-label="Previous occasions">←</button>
+        <button class="arrow" id="occNext" aria-label="Next occasions">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="occ-track" id="occTrack" tabindex="0" aria-label="Gifting occasions">
+    <a href="#kits" class="occ" data-filter="preonboarding"><span class="occ-i">01</span><span class="occ-n">Pre-onboarding</span><p>Build excitement before day one.</p></a>
+    <a href="#kits" class="occ" data-filter="newjoinee"><span class="occ-i">02</span><span class="occ-n">New hire</span><p>Welcome kits for new joiners.</p></a>
+    <a href="#kits" class="occ" data-filter="appreciation"><span class="occ-i">03</span><span class="occ-n">Team appreciation</span><p>Say thank you to the people who deliver.</p></a>
+    <a href="#more" class="occ"><span class="occ-i">04</span><span class="occ-n">Product launch</span><p>Launch kits that get noticed.</p></a>
+    <a href="#kits" class="occ" data-filter="conference"><span class="occ-i">05</span><span class="occ-n">Conference kits</span><p>Useful, branded and sustainable.</p></a>
+    <a href="#more" class="occ"><span class="occ-i">06</span><span class="occ-n">Client gifts</span><p>Strengthen every relationship.</p></a>
+    <a href="#kits" class="occ" data-filter="milestone"><span class="occ-i">07</span><span class="occ-n">Festivals</span><p>Festive hampers for teams and clients.</p></a>
+    <a href="#kits" class="occ" data-filter="milestone"><span class="occ-i">08</span><span class="occ-n">Work anniversary</span><p>Celebrate milestones that matter.</p></a>
+    <a href="#more" class="occ"><span class="occ-i">09</span><span class="occ-n">PR kits</span><p>Boxes made for unboxing.</p></a>
+    <a href="#more" class="occ"><span class="occ-i">10</span><span class="occ-n">Events</span><p>Giveaways and event merchandise.</p></a>
+  </div>
+</section>
+
+<!-- GIFT KITS -->
+<section class="section section-alt" id="kits">
+  <div class="wrap">
+    <div class="head head-row">
+      <div><p class="kicker">Signature gift kits</p><h2>Ready-to-gift kits, fully customisable</h2></div>
+      <p>Every kit can carry your logo and comes with a customised message notecard. Swap items to fit your budget.</p>
+    </div>
+    <div class="tabs" id="filters" role="tablist">
+      <button class="chip active" data-filter="all">All kits</button>
+      <button class="chip" data-filter="preonboarding">Pre-onboarding</button>
+      <button class="chip" data-filter="newjoinee">New joinee</button>
+      <button class="chip" data-filter="appreciation">Employee appreciation</button>
+      <button class="chip" data-filter="conference">Conference</button>
+      <button class="chip" data-filter="milestone">Milestone</button>
+    </div>
+    <p class="filter-note" id="filterNote"></p>
+    <div class="kits" id="kitGrid"></div>
+  </div>
+</section>
+
+<!-- REWARDS & RECOGNITION -->
+<section class="section" id="rewards">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Rewards & recognition</p>
+      <h2>Celebrate. Appreciate. Inspire.</h2>
+      <p class="lead">Recognise achievements and build a more engaged workplace.</p>
+      <ul class="ticks">
+        <li>Trophies & awards</li>
+        <li>Certificates & plaques</li>
+        <li>Premium gifting</li>
+        <li>Experiences & custom rewards</li>
+      </ul>
+      <p class="pull">Recognise today. Inspire tomorrow.</p>
+    </div>
+    <img class="split-img" src="images/rewards-recognition.jpg" alt="An employee receiving an award at a rewards and recognition event" loading="lazy" width="856" height="468">
+  </div>
+</section>
+
+<!-- CUSTOMISED MERCHANDISE -->
+<section class="section section-alt" id="merch">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Customised merchandise</p><h2>Bags, T-shirts & lanyards</h2></div>
+    <div class="merch">
+      <img class="merch-main" src="images/merch-bags-tshirts.jpg" alt="Progain-branded laptop backpack, duffle bag, polo and round-neck T-shirts" loading="lazy" width="1400" height="788">
+      <div class="merch-list">
+        <div><h3>Bags</h3><p>Laptop backpacks, gym and travel duffles.</p></div>
+        <div><h3>T-shirts</h3><p>Polo and round-neck, with custom branding.</p></div>
+        <div class="merch-lanyard"><img src="images/merch-lanyard.jpg" alt="Custom printed lanyard" loading="lazy" width="228" height="537"><div><h3>Lanyards</h3><p>Custom printed ID and event lanyards.</p></div></div>
+      </div>
+    </div>
+    <p class="note">Illustrative product concepts.</p>
+  </div>
+</section>
+
+<!-- BEYOND THE HAMPER -->
+<section class="section" id="more">
+  <div class="wrap">
+    <div class="head"><p class="kicker">More possibilities</p><h2>Gifting beyond the hamper</h2></div>
+    <div class="more">
+      <figure><img src="images/more-client-gifts.jpg" alt="" loading="lazy"><figcaption>Client gifts</figcaption></figure>
+      <figure><img src="images/more-pr-kits.jpg" alt="" loading="lazy"><figcaption>PR kits</figcaption></figure>
+      <figure><img src="images/more-theme-gifts.jpg" alt="" loading="lazy"><figcaption>Theme gifts</figcaption></figure>
+      <figure><img src="images/more-exhibition-giveaways.jpg" alt="" loading="lazy"><figcaption>Exhibition giveaways</figcaption></figure>
+      <figure><img src="images/more-product-launch.jpg" alt="" loading="lazy"><figcaption>Product launch</figcaption></figure>
+      <figure><img src="images/more-work-anniversary.jpg" alt="" loading="lazy"><figcaption>Work anniversary</figcaption></figure>
+      <figure><img src="images/more-retail.jpg" alt="" loading="lazy"><figcaption>Retail</figcaption></figure>
+      <figure><img src="images/more-custom-merchandise.jpg" alt="" loading="lazy"><figcaption>Customised merchandise</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section section-alt" id="how">
+  <div class="wrap">
+    <div class="head"><p class="kicker">How it works</p><h2>From concept to completion</h2></div>
+    <ol class="steps">
+      <li><span class="dot"></span><h3>Share the occasion</h3><p>Tell us who you're gifting, how many, your budget and timeline.</p></li>
+      <li><span class="dot"></span><h3>We curate</h3><p>Pick a signature kit or let us build one from our product range.</p></li>
+      <li><span class="dot"></span><h3>Customise & brand</h3><p>Your logo on products and packaging, plus a personal notecard.</p></li>
+      <li><span class="dot"></span><h3>Delivered on time</h3><p>Quality-checked, packed and delivered to schedule.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PROCUREMENT / CLOUD FACTORY -->
+<section class="procurement" id="procurement">
+  <div class="wrap">
+    <div class="proc-hero">
+      <div>
+        <p class="kicker light">Procurement redefined · #ProcureWithGain</p>
+        <h2>Your own cloud factory</h2>
+        <p class="lead light">Beyond gifting, Progain is one of India's fastest-growing B2B manufacturing startups. We fulfil your procurement and manufacturing needs through a cloud-connected network of 100+ micro, small and medium manufacturing units across India.</p>
+        <p class="body light">When you need something, in your timeline, with QC ensured: Progain gets it done. Our team includes alumni of top engineering and business schools, with experience at Accenture, OYO, Prodo and Schlumberger.</p>
+      </div>
+      <img src="images/proc-engineer.jpg" alt="Engineer inspecting production on a factory floor" loading="lazy" width="1400" height="933">
+    </div>
+
+    <div class="proc-cats">
+      <article>
+        <img src="images/proc-riding-gear.jpg" alt="Delivery rider in branded riding gear" loading="lazy">
+        <h3>Uniforms & riding gear</h3>
+        <p>T-shirts · Gloves · Hoodies · Bags</p>
+      </article>
+      <article>
+        <img src="images/proc-packaging.jpg" alt="Corrugated boxes and packaging material" loading="lazy">
+        <h3>Packaging</h3>
+        <p>Corrugated boxes · Tamper-proof bags · Net roll · LDPE poly bags</p>
+      </article>
+      <article>
+        <img src="images/proc-sustainable.jpg" alt="Compostable cups, bowls and food containers" loading="lazy">
+        <h3>Sustainable products</h3>
+        <p>Biodegradable bags · Paper bags · Cloth pouches</p>
+      </article>
+    </div>
+
+    <div class="proc-features">
+      <div><strong>Ready products</strong><span>Off the shelf, fast.</span></div>
+      <div><strong>Made-to-order</strong><span>Built to your spec.</span></div>
+      <div><strong>White-labelled</strong><span>Your brand on it.</span></div>
+      <div><strong>Live tracking</strong><span>SKU-level visibility.</span></div>
+      <div><strong>One-touch reorder</strong><span>Low-stock alerts, 1-click replenishment.</span></div>
+    </div>
+
+    <div class="proc-app">
+      <img src="images/proc-dashboard.jpg" alt="Progain procurement dashboard showing inventory and orders" loading="lazy" width="1400" height="788">
+      <div>
+        <h3>Procurement as easy as ordering food online</h3>
+        <p class="body light">Your team stays updated in real time through the whole order-to-delivery journey.</p>
+        <ul class="ticks light">
+          <li>Personalised dashboard</li>
+          <li>SKU-level tracking</li>
+          <li>Quick integrations with your ERP and purchasing system</li>
+          <li>Low-inventory notifications and 1-click replenishment</li>
+          <li>Progain client app and manufacturer app, live on Play Store</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="compare">
+      <h3>Save time spent dealing with multiple vendors and manual processes</h3>
+      <div class="compare-scroll">
+        <table>
+          <thead><tr><th></th><th>Progain cloud factory</th><th>Traditional vendors</th></tr></thead>
+          <tbody>
+            <tr><th>Vendors</th><td class="yes">One-stop solution for multiple categories and products</td><td class="no">Multiple vendors for different categories</td></tr>
+            <tr><th>Quality</th><td class="yes">Quality-assured supply</td><td class="no">No or basic quality standards</td></tr>
+            <tr><th>Visibility</th><td class="yes">Personalised tech dashboard</td><td class="no">Unorganised communication</td></tr>
+            <tr><th>Support</th><td class="yes">Dedicated account manager</td><td class="no">No single point of contact</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="wrap faq-in">
+    <div class="head"><h2>Questions</h2><p>Can't find yours? <a href="#contact" class="u">Ask us.</a></p></div>
+    <div class="faq">
+      <details><summary>Can the kits carry our company branding?</summary><p>Yes. Customisation and branding is at the heart of what we do: your logo on products, boxes and notecards, so every gift reflects your brand identity.</p></details>
+      <details><summary>Can we change what's inside a kit?</summary><p>Yes. Our signature kits are a starting point. We can swap items, change packaging or build a kit from scratch from our curated range, across categories and budgets.</p></details>
+      <details><summary>What occasions do you cover?</summary><p>Pre-onboarding, new hires, team appreciation, product launches, conference kits, client gifts, festivals, work anniversaries, PR kits and events, along with rewards & recognition and customised merchandise.</p></details>
+      <details><summary>Does every kit include a message?</summary><p>Yes. Every kit includes a customised message notecard.</p></details>
+      <details><summary>Where are you based?</summary><p>We work with teams in Delhi, Mumbai and Bangalore, and our office is in Noida, Uttar Pradesh.</p></details>
+      <details><summary>Do you also handle bulk procurement?</summary><p>Yes. Through our cloud factory we manufacture and procure uniforms, riding gear, packaging and sustainable products, ready, made-to-order or white-labelled.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-alt" id="contact">
+  <div class="wrap contact-in">
+    <div>
+      <p class="kicker">Get in touch</p>
+      <h2>Let's create something worth remembering.</h2>
+      <p class="lead">For new business enquiries, please reach out to us.</p>
+      <div class="person">
+        <strong class="js-person"></strong>
+        <span class="js-role"></span>
+      </div>
+      <ul class="contact-list">
+        <li><span>Phone</span><a href="#" class="js-phone"></a></li>
+        <li><span>Email</span><a href="#" class="js-email"></a></li>
+        <li><span>Website</span><a href="#" class="js-web" target="_blank" rel="noopener"></a></li>
+        <li><span>Office</span><address class="js-address"></address></li>
+        <li><span>Cities</span><p class="js-cities"></p></li>
+      </ul>
+    </div>
+    <form class="form" id="enquiryForm" novalidate>
+      <div class="row">
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Company<input name="company" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label>Phone<input name="phone" type="tel" required pattern="[0-9+\s-]{8,}" autocomplete="tel"></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+      </div>
+      <div class="row">
+        <label>Occasion
+          <select name="occasion" id="occasionSelect">
+            <option>Pre-onboarding</option><option>New hire</option><option>Team appreciation</option><option>Product launch</option>
+            <option>Conference kits</option><option>Client gifts</option><option>Festivals</option><option>Work anniversary</option>
+            <option>PR kits</option><option>Events</option><option>Rewards & recognition</option><option>Customised merchandise</option><option>Procurement</option><option>Other</option>
+          </select>
+        </label>
+        <label>Quantity<input name="qty" type="number" min="1" placeholder="e.g. 50"></label>
+      </div>
+      <label>Message<textarea name="message" id="messageField" rows="3" placeholder="Budget per kit, delivery date, cities, a kit you liked…"></textarea></label>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-dark" data-via="whatsapp">Send on WhatsApp</button>
+        <button type="submit" class="btn btn-line" data-via="email">Send by email</button>
+      </div>
+      <p class="form-note" id="formNote">Opens WhatsApp or your email app with the details filled in. Nothing is stored on this site.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <img src="images/progain-logo-white.png" alt="Progain" width="186" height="59">
+      <p>Thoughtful gifts. Lasting impressions.<br>#ProcureWithGain</p>
+    </div>
+    <div class="footer-in">
+      <div><h4>Gifting</h4><a href="#kits">Gift kits</a><a href="#occasions">Occasions</a><a href="#rewards">Rewards & recognition</a><a href="#merch">Merchandise</a></div>
+      <div><h4>Company</h4><a href="#about">About us</a><a href="#procurement">Procurement</a><a href="#clients">Clients</a><a href="#faq">FAQ</a></div>
+      <div><h4>Contact</h4><a href="#" class="js-phone"></a><a href="#" class="js-email"></a><a href="#" class="js-web" target="_blank" rel="noopener"></a></div>
+      <div><h4>Office</h4><address class="js-address"></address></div>
+    </div>
+    <p class="footer-bottom">© <span id="year"></span> Progain. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="#" class="wa-float js-wa" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.1 16 5.1s11 4.8 11 10.7-4.9 10.6-11 10.6zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.3z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
